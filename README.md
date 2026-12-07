@@ -33,4 +33,4 @@ Atualmente desenvolvo conhecimentos em planejamento e execução de testes, cria
 
 ## 📫 Entre em contato
 
-[LinkedIn](COLOQUE-AQUI-SEU-LINK-DO-LINKEDIN)
+[LinkedIn](https://www.linkedin.com/in/qa-hugo-melo-da-silva/)
