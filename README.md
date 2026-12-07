@@ -19,7 +19,7 @@ Atualmente desenvolvo conhecimentos em planejamento e execução de testes, cria
 - Playwright
 - JavaScript e TypeScript
 - Java e Programação Orientada a Objetos
-- Swagger
+- Swagger e Postman
 - PostgreSQL e SQL
 - Git e GitLab
 - HTML, CSS e React
